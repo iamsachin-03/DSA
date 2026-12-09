@@ -20,14 +20,13 @@ class Solution(object):
 
         # STEP 1: Merge both arrays.
         # Compare the current elements of both arrays and always pick the smaller one.
-        #
         # This guarantees that elements are added to merged in sorted order.
+
         while i < m and j < n:
 
             if nums1[i] <= nums2[j]:
 
-                # nums1[i] is smaller or equal.
-                # Include it in the merged array.
+                # nums1[i] is smaller or equal. Include it in the merged array.
                 merged.append(nums1[i])
 
                 # Move the nums1 pointer forward.
@@ -35,8 +34,7 @@ class Solution(object):
 
             else:
 
-                # nums2[j] is smaller.
-                # Include it in the merged array.
+                # nums2[j] is smaller. Include it in the merged array.
                 merged.append(nums2[j])
 
                 # Move the nums2 pointer forward.
@@ -45,11 +43,9 @@ class Solution(object):
         # STEP 2: Add remaining elements.
         #
         # The above loop stops when either array is exhausted.
-        # The remaining elements in the other array are already sorted,
-        # and all of them are greater than or equal to the elements
-        # already added from that array.
-        #
+        # The remaining elements in the other array are already sorted, and all of them are greater than # or equal to the elements already added from that array.
         # So we can directly append the remaining elements.
+
         merged.extend(nums1[i:])
         merged.extend(nums2[j:])
 
@@ -57,34 +53,29 @@ class Solution(object):
         total = len(merged)
 
         # CASE 1: Odd number of elements.
-        #
         # Example: [1, 2, 3]
         # Middle index = total // 2 = 1
         # Median = merged[1] = 2
-        if total % 2 == 1:
 
+        if total % 2 == 1:₹ 
             return float(merged[total // 2])
 
         # CASE 2: Even number of elements.
-        #
         # Example: [1, 2, 3, 4]
         # Middle elements are at indices:
         # total // 2 - 1 = 1
         # total // 2     = 2
-        #
         # Median = (2 + 3) / 2 = 2.5
+        
         else:
-
             mid1 = merged[total // 2 - 1]
             mid2 = merged[total // 2]
-
             return (mid1 + mid2) / 2.0
 
 
         # TIME COMPLEXITY: O(m + n)
         # Every element from both arrays is visited and inserted once.
         # Appending the remaining elements also takes linear time overall.
-        #
         # SPACE COMPLEXITY: O(m + n)
         # We create a separate merged array containing all m + n elements.
 
