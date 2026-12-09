@@ -81,13 +81,11 @@ class Solution(object):
 
         '''
         # OBSERVATION 1:
-        # Both arrays are sorted, so we can use binary search
-        # to find a valid partition instead of merging them.
+        # Both arrays are sorted, so we can use binary search to find a valid partition instead of merging them.
         #
         # OBSERVATION 2:
         # Always binary search on the smaller array.
-        # This minimizes the search space and ensures
-        # the overall time complexity is O(log(min(m, n))).
+        # This minimizes the search space and ensures the overall time complexity is O(log(min(m, n))).
 
         if len(nums1) > len(nums2):
             nums1, nums2 = nums2, nums1
@@ -95,11 +93,9 @@ class Solution(object):
         m = len(nums1)
         n = len(nums2)
 
-        # We want the left partition to contain half
-        # of all elements.
+        # We want the left partition to contain half of all elements.
         #
-        # For an odd total, the left partition gets one
-        # extra element.
+        # For an odd total, the left partition gets one extra element.
         #
         # Example:
         # Total = 5 -> half = 3
@@ -121,8 +117,7 @@ class Solution(object):
             # Binary search gives us the candidate partition.
             i = (low + high) // 2
 
-            # The remaining elements required in the left
-            # partition must come from nums2.
+            # The remaining elements required in the left partition must come from nums2.
             #
             # Therefore:
             # i + j = half
