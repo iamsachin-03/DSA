@@ -1,4 +1,3 @@
-
 # Definition for a binary tree node.
 # LeetCode provides this class automatically.
 #
@@ -16,15 +15,13 @@ class Solution:
         # Preorder = Root -> Left -> Right
         # Inorder  = Left -> Root -> Right
         #
-        # The first element of every preorder subtree
-        # is its root.
+        # The first element of every preorder subtree is its root.
         #
         # The root's position in inorder divides the
         # remaining nodes into left and right subtrees.
 
         # OPTIMIZATION:
-        # Instead of searching for the root in inorder
-        # during every recursive call, build a HashMap.
+        # Instead of searching for the root in inorder during every recursive call, build a HashMap.
         #
         # Key   = Node value
         # Value = Its index in inorder
@@ -67,8 +64,7 @@ class Solution:
             # Return None to indicate an empty child.
             #
             # Example:
-            # If a node has no left child, the recursive
-            # call for its left subtree returns None.
+            # If a node has no left child, the recursive call for its left subtree returns None.
             if preStart > preEnd:
                 return None
 
@@ -84,8 +80,7 @@ class Solution:
             # HashMap provides the root's inorder index
             # in O(1) average time.
             #
-            # This index tells us exactly where to split
-            # the left and right subtrees.
+            # This index tells us exactly where to split the left and right subtrees.
             rootInIndex = inToIndex[rootVal]
 
             # STEP 3: CALCULATE LEFT SUBTREE SIZE.
@@ -194,10 +189,7 @@ class Solution:
         # ranges until every node is constructed.
         n = len(preorder)
 
-        return build(
-            0, n - 1,
-            0, n - 1
-        )
+        return build(0, n - 1,0, n - 1)
 
 
 # TIME COMPLEXITY: O(N)
