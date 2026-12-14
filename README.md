@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
 | [0941-valid-mountain-array](https://github.com/iamsachin-03/DSA/tree/master/0941-valid-mountain-array) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/iamsachin-03/DSA/tree/master/2303-calculate-amount-paid-in-taxes) |
+| [2865-beautiful-towers-i](https://github.com/iamsachin-03/DSA/tree/master/2865-beautiful-towers-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/iamsachin-03/DSA/tree/master/0394-decode-string) |
+| [2865-beautiful-towers-i](https://github.com/iamsachin-03/DSA/tree/master/2865-beautiful-towers-i) |
 ## Recursion
 |  |
 | ------- |
@@ -110,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2865-beautiful-towers-i](https://github.com/iamsachin-03/DSA/tree/master/2865-beautiful-towers-i) |
 <!---LeetCode Topics End-->
