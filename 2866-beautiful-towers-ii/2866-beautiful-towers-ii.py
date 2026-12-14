@@ -1,5 +1,26 @@
 class Solution:
     def maximumSumOfHeights(self, heights: List[int]) -> int:
+        '''
+        n = len(maxHeights)
+        max_sum = 0
+        for peak in range(n):
+            heights = [0] * n
+            # Set peak to maximum allowed height
+            heights[peak] = maxHeights[peak]
+
+            # Build left side
+            for i in range(peak - 1, -1, -1):
+                heights[i] = min(maxHeights[i], heights[i + 1])
+
+            # Build right side
+            for i in range(peak + 1, n):
+                heights[i] = min(maxHeights[i], heights[i - 1])
+
+            max_sum = max(max_sum, sum(heights))
+
+        return max_sum
+
+        '''
         n = len(heights)
 
         # left[i] stores the maximum possible sum of tower heights
@@ -36,7 +57,6 @@ class Solution:
             # - If stack is empty, no such previous index exists.
             if stack:
                 previousSmallerIndex = stack[-1]
-
                 # The segment from previousSmallerIndex + 1 to i can have height = heights[i].
                 #
                 # Number of towers in this segment: i - previousSmallerIndex
@@ -49,7 +69,6 @@ class Solution:
 
             else:
                 # No previous smaller tower exists.
-                #
                 # This means every tower from index 0 to i can be adjusted to heights[i].
                 #
                 # There are i + 1 towers in this segment.
