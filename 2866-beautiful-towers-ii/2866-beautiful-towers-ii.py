@@ -1,6 +1,5 @@
 class Solution:
     def maximumSumOfHeights(self, heights: List[int]) -> int:
-
         n = len(heights)
 
         # left[i] stores the maximum possible sum of tower heights
@@ -21,7 +20,6 @@ class Solution:
         # =====================================================
 
         for i in range(n):
-
             # Remove all previous towers whose heights are
             # greater than OR equal to the current tower.
             #
@@ -39,27 +37,20 @@ class Solution:
             if stack:
                 previousSmallerIndex = stack[-1]
 
-                # The segment from previousSmallerIndex + 1 to i
-                # can have height = heights[i].
+                # The segment from previousSmallerIndex + 1 to i can have height = heights[i].
                 #
-                # Number of towers in this segment:
-                # i - previousSmallerIndex
+                # Number of towers in this segment: i - previousSmallerIndex
                 #
-                # Contribution of this segment:
-                # heights[i] * (i - previousSmallerIndex)
+                # Contribution of this segment: heights[i] * (i - previousSmallerIndex)
                 #
                 # Everything before previousSmallerIndex has
                 # already been calculated in left[previousSmallerIndex].
-                left[i] = (
-                    left[previousSmallerIndex]
-                    + heights[i] * (i - previousSmallerIndex)
-                )
+                left[i] = (left[previousSmallerIndex] + heights[i] * (i - previousSmallerIndex))
 
             else:
                 # No previous smaller tower exists.
                 #
-                # This means every tower from index 0 to i
-                # can be adjusted to heights[i].
+                # This means every tower from index 0 to i can be adjusted to heights[i].
                 #
                 # There are i + 1 towers in this segment.
                 left[i] = heights[i] * (i + 1)
@@ -72,8 +63,7 @@ class Solution:
         # PASS 2: Calculate the maximum contribution from RIGHT.
         # =====================================================
 
-        # Clear the stack because we are starting a new traversal
-        # to find NEXT smaller elements.
+        # Clear the stack because we are starting a new traversal to find NEXT smaller elements.
         stack.clear()
 
         # Traverse from right to left.
@@ -90,24 +80,16 @@ class Solution:
             if stack:
                 nextSmallerIndex = stack[-1]
 
-                # The segment from i to nextSmallerIndex - 1
-                # can have height = heights[i].
+                # The segment from i to nextSmallerIndex - 1 can have height = heights[i].
                 #
-                # Number of towers in this segment:
-                # nextSmallerIndex - i
+                # Number of towers in this segment: nextSmallerIndex - i
                 #
-                # Add the already calculated contribution
-                # from nextSmallerIndex onwards.
-                right[i] = (
-                    right[nextSmallerIndex]
-                    + heights[i] * (nextSmallerIndex - i)
-                )
+                # Add the already calculated contribution from nextSmallerIndex onwards.
+                right[i] = (right[nextSmallerIndex] + heights[i] * (nextSmallerIndex - i))
 
             else:
                 # No next smaller tower exists.
-                #
-                # Therefore, every tower from i to n-1
-                # can be adjusted to heights[i].
+                # Therefore, every tower from i to n-1 can be adjusted to heights[i].
                 #
                 # Number of towers = n - i.
                 right[i] = heights[i] * (n - i)
