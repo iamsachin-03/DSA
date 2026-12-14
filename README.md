@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0941-valid-mountain-array](https://github.com/iamsachin-03/DSA/tree/master/0941-valid-mountain-array) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/iamsachin-03/DSA/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2865-beautiful-towers-i](https://github.com/iamsachin-03/DSA/tree/master/2865-beautiful-towers-i) |
+| [2866-beautiful-towers-ii](https://github.com/iamsachin-03/DSA/tree/master/2866-beautiful-towers-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0394-decode-string](https://github.com/iamsachin-03/DSA/tree/master/0394-decode-string) |
 | [2865-beautiful-towers-i](https://github.com/iamsachin-03/DSA/tree/master/2865-beautiful-towers-i) |
+| [2866-beautiful-towers-ii](https://github.com/iamsachin-03/DSA/tree/master/2866-beautiful-towers-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -116,4 +118,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2865-beautiful-towers-i](https://github.com/iamsachin-03/DSA/tree/master/2865-beautiful-towers-i) |
+| [2866-beautiful-towers-ii](https://github.com/iamsachin-03/DSA/tree/master/2866-beautiful-towers-ii) |
 <!---LeetCode Topics End-->
