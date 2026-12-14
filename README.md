@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/iamsachin-03/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/iamsachin-03/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0134-gas-station](https://github.com/iamsachin-03/DSA/tree/master/0134-gas-station) |
+| [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/iamsachin-03/DSA/tree/master/2303-calculate-amount-paid-in-taxes) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/iamsachin-03/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 ## Tree
 |  |
 | ------- |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0394-decode-string](https://github.com/iamsachin-03/DSA/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 ## Depth-First Search
@@ -90,4 +93,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/iamsachin-03/DSA/tree/master/0394-decode-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
+## Trie
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
+## Memoization
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 <!---LeetCode Topics End-->
