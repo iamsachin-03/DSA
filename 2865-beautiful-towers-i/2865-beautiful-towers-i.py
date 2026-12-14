@@ -21,8 +21,7 @@ class Solution:
             # Build the left side of the mountain.
             # -----------------------------------------
 
-            # The tower immediately to the left of the peak
-            # cannot be taller than the peak.
+            # The tower immediately to the left of the peak cannot be taller than the peak.
             previousHeight = peakHeight
 
             # Move from the peak towards index 0.
