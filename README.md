@@ -98,10 +98,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/iamsachin-03/DSA/tree/master/0394-decode-string) |
+| [0509-fibonacci-number](https://github.com/iamsachin-03/DSA/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
+| [0509-fibonacci-number](https://github.com/iamsachin-03/DSA/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -114,9 +116,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
+| [0509-fibonacci-number](https://github.com/iamsachin-03/DSA/tree/master/0509-fibonacci-number) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [2865-beautiful-towers-i](https://github.com/iamsachin-03/DSA/tree/master/2865-beautiful-towers-i) |
 | [2866-beautiful-towers-ii](https://github.com/iamsachin-03/DSA/tree/master/2866-beautiful-towers-ii) |
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/iamsachin-03/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
