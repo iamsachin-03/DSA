@@ -3,8 +3,10 @@ class Solution:
         '''
         n = len(maxHeights)
         max_sum = 0
+
         for peak in range(n):
             heights = [0] * n
+            
             # Set peak to maximum allowed height
             heights[peak] = maxHeights[peak]
 
