@@ -11,15 +11,14 @@ class Solution:
             for j in range(i + 1, n-1):
                 for k in range(j + 1, n):
 
-                    a, b, c = sorted(
-                        [nums[i], nums[j], nums[k]]
-                    )
+                    a, b, c = sorted([nums[i], nums[j], nums[k]])
 
                     if a + b > c:
                         count += 1
 
         return count
         '''
+        # TC: O(nlogn) + O(n^2) = O(n^2)
     
         nums.sort()
         n = len(nums)
