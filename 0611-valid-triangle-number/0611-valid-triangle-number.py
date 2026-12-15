@@ -1,12 +1,14 @@
 class Solution:
-    def triangleNumber(self, nums: list[int]) -> int:
+    def triangleNumber(self, nums):
         '''
         # Brute Force
+        # Time: (O(n^3)), plus (O(nlogn)) for sorting
+
         n = len(nums)
         count = 0
 
-        for i in range(n):
-            for j in range(i + 1, n):
+        for i in range(n-2):
+            for j in range(i + 1, n-1):
                 for k in range(j + 1, n):
 
                     a, b, c = sorted(
@@ -18,6 +20,7 @@ class Solution:
 
         return count
         '''
+    
         nums.sort()
         n = len(nums)
         count = 0
@@ -34,4 +37,5 @@ class Solution:
                     i += 1
 
         return count
+    
             
