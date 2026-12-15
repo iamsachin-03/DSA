@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/iamsachin-03/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
+| [1396-design-underground-system](https://github.com/iamsachin-03/DSA/tree/master/1396-design-underground-system) |
 ## Tree
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0394-decode-string](https://github.com/iamsachin-03/DSA/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
+| [1396-design-underground-system](https://github.com/iamsachin-03/DSA/tree/master/1396-design-underground-system) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -126,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/iamsachin-03/DSA/tree/master/0509-fibonacci-number) |
+## Design
+|  |
+| ------- |
+| [1396-design-underground-system](https://github.com/iamsachin-03/DSA/tree/master/1396-design-underground-system) |
 <!---LeetCode Topics End-->
