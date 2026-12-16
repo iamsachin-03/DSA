@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
 | [0941-valid-mountain-array](https://github.com/iamsachin-03/DSA/tree/master/0941-valid-mountain-array) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/iamsachin-03/DSA/tree/master/2303-calculate-amount-paid-in-taxes) |
+| [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
 | [2865-beautiful-towers-i](https://github.com/iamsachin-03/DSA/tree/master/2865-beautiful-towers-i) |
 | [2866-beautiful-towers-ii](https://github.com/iamsachin-03/DSA/tree/master/2866-beautiful-towers-ii) |
 ## Binary Search
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/iamsachin-03/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [1396-design-underground-system](https://github.com/iamsachin-03/DSA/tree/master/1396-design-underground-system) |
+| [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
 ## Tree
 |  |
 | ------- |
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
+| [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
 ## String
 |  |
 | ------- |
@@ -90,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/iamsachin-03/DSA/tree/master/2303-calculate-amount-paid-in-taxes) |
+| [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
 ## Stack
 |  |
 | ------- |
@@ -132,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1396-design-underground-system](https://github.com/iamsachin-03/DSA/tree/master/1396-design-underground-system) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
 <!---LeetCode Topics End-->
