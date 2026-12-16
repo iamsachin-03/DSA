@@ -1,20 +1,14 @@
 import heapq
-
 class Solution:
     def mostBooked(self, n: int, meetings: List[List[int]]) -> int:
-
         # Process meetings in increasing original start-time order.
-        #
         # This is essential: when meetings are delayed, the meeting
         # with the earlier original start time must get priority.
         meetings.sort()
-
         # -----------------------------------------------------
         # MIN-HEAP 1: Available rooms.
         # -----------------------------------------------------
-        #
         # Initially, every room is available.
-        #
         # We store only room numbers.
         # A min-heap ensures that we always get the smallest
         # available room number first.
@@ -24,15 +18,13 @@ class Solution:
         # -----------------------------------------------------
         # MIN-HEAP 2: Occupied rooms.
         # -----------------------------------------------------
-        #
         # Each entry is:
         # (meeting ending time, room number)
-        #
         # The heap sorts entries by:
         # 1. Earliest ending time.
         # 2. Smallest room number if ending times are equal.
-        #
         # Initially, no rooms are occupied.
+
         occupiedRooms = []
 
         # meetingCount[i] stores how many meetings room i has hosted.
@@ -68,9 +60,7 @@ class Solution:
             # =================================================
 
             if availableRooms:
-
                 # CASE 1: At least one room is available.
-                #
                 # Choose the smallest-numbered available room.
                 room = heapq.heappop(availableRooms)
 
@@ -81,9 +71,7 @@ class Solution:
             else:
 
                 # CASE 2: Every room is occupied.
-                #
                 # Choose the room that becomes free earliest.
-                #
                 # Because occupiedRooms stores (endTime, room),
                 # heap ordering also resolves ties by smaller room number.
                 earliestEndTime, room = heapq.heappop(occupiedRooms)
@@ -107,7 +95,6 @@ class Solution:
             meetingCount[room] += 1
 
             # The room is now occupied until newEndTime.
-            #
             # Push its updated ending time and room number
             # into the occupied-room min-heap.
             heapq.heappush(occupiedRooms, (newEndTime, room))
@@ -123,7 +110,6 @@ class Solution:
         for room in range(1, n):
 
             # Update only when we find a strictly larger count.
-            #
             # If two rooms have the same count, we do not update.
             # Therefore, the smaller room number wins automatically.
             if meetingCount[room] > meetingCount[answer]:
