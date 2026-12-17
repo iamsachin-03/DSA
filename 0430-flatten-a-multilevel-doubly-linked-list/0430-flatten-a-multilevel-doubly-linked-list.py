@@ -10,6 +10,9 @@ class Node:
 
 class Solution:
     def flatten(self, head: 'Optional[Node]') -> 'Optional[Node]':
+        # Time: O(N)) — every node is visited once.
+        # Auxiliary space: O(D) — at most one saved next pointer per nested child level.
+        
         if not head:
             return head
 
