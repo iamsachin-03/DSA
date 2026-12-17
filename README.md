@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
+| [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
 | [0941-valid-mountain-array](https://github.com/iamsachin-03/DSA/tree/master/0941-valid-mountain-array) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/iamsachin-03/DSA/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/iamsachin-03/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
+| [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
 | [1396-design-underground-system](https://github.com/iamsachin-03/DSA/tree/master/1396-design-underground-system) |
 | [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
 ## Tree
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
+| [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
 | [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
 ## String
 |  |
@@ -140,4 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
