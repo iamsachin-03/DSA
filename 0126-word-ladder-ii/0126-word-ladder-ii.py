@@ -14,21 +14,18 @@ class Solution:
         # beginWord is our starting point, not a word to discover again.
         wordSet.discard(beginWord)
 
-        # --------------------------------------------------
+        # ----------------------------------------------------------------------------------------
         # STEP 2: Initialize BFS structures.
-        # --------------------------------------------------
+        # ----------------------------------------------------------------------------------------
 
         # Queue stores words waiting to be explored.
         queue = deque([beginWord])
 
-        # Distance represents the minimum number of transformations
-        # required to reach each word from beginWord.
-        #
+        # Distance represents the minimum number of transformations required to reach each word from beginWord.
         # beginWord has distance 0 because no transformation is needed.
         distance = {beginWord: 0}
 
         # parents[word] stores ALL previous words that can reach this word using a shortest path.
-        #
         # defaultdict(list) allows multiple shortest parents.
         parents = defaultdict(list)
 
@@ -39,17 +36,14 @@ class Solution:
         # --------------------------------------------------
         # STEP 3: BFS to find shortest distances and all parents.
         # --------------------------------------------------
-
         while queue:
 
             currentWord = queue.popleft()
-
             # Current word's shortest distance from beginWord.
             currentDistance = distance[currentWord]
 
             # Once we know the shortest distance to endWord,
             # we don't need to expand words at that distance or beyond.
-            #
             # However, we must finish processing the previous level
             # so that ALL shortest parents of endWord are collected.
             if endDistance is not None and currentDistance >= endDistance:
@@ -60,13 +54,11 @@ class Solution:
 
             # Try changing every character position.
             for i in range(len(word)):
-
                 # Save the original character for restoration.
                 originalChar = word[i]
 
                 # Try every lowercase English letter.
                 for char in 'abcdefghijklmnopqrstuvwxyz':
-
                     # No transformation if the character stays unchanged.
                     if char == originalChar:
                         continue
@@ -81,7 +73,6 @@ class Solution:
 
                     # Distance to this neighbor through currentWord.
                     newDistance = currentDistance + 1
-
                     # --------------------------------------------------
                     # CASE 1: First time discovering this word.
                     # --------------------------------------------------
@@ -92,6 +83,7 @@ class Solution:
 
                         # currentWord is its first shortest parent.
                         parents[newWord].append(currentWord)
+                        # print("parents list is", parents)
 
                         # We discovered the destination.
                         # Remember its shortest distance.
@@ -105,7 +97,6 @@ class Solution:
                     # CASE 2: Another shortest path reaches this word.
                     # --------------------------------------------------
                     elif distance[newWord] == newDistance:
-
                         # Do NOT discard this connection!
                         # Another word at the previous BFS level can also be a shortest parent.
                         # This is essential because we need ALL shortest transformation sequences.
@@ -121,32 +112,26 @@ class Solution:
         # --------------------------------------------------
         # STEP 4: Backtrack from endWord to beginWord.
         # --------------------------------------------------
-
         result = []
 
         # We construct paths backwards, starting from endWord.
         path = [endWord]
 
         def backtrack(currentWord):
-
             # Base case:
             # Reaching beginWord means we have constructed
-            # one complete shortest path in reverse order.
+            # One complete shortest path in reverse order.
             if currentWord == beginWord:
-
                 # Copy the path because it will be modified during subsequent backtracking.
                 result.append(path[::-1])
                 return
 
             # Explore every shortest parent of currentWord.
             for parent in parents[currentWord]:
-
                 # Move one step backward in the transformation.
                 path.append(parent)
-
                 # Continue reconstructing the path.
                 backtrack(parent)
-
                 # Backtrack:
                 # Remove this parent so we can explore another possible shortest path.
                 path.pop()
