@@ -3,8 +3,7 @@
 # ============================================================
 # INTUITION:
 #   Think of each word as a NODE in a graph.
-#   Two words are connected by an EDGE if they differ by exactly
-#   one character.
+#   Two words are connected by an EDGE if they differ by exactly one character.
 #
 #   "hit" → "hot" → "dot" → "dog" → "cog"
 #    ↑        ↑       ↑       ↑       ↑
@@ -29,7 +28,7 @@
 #   Level 2 = all words reachable in 2 transformations ... and so on
 #   First time we reach endWord = shortest path. ✓
 #
-# TIME:  O(N * L * 26)  N=wordList size, L=word length
+# TIME:  O(N * L * 26)  N = wordList size, L = word length
 # SPACE: O(N)           visited set + queue
 # ============================================================
 
