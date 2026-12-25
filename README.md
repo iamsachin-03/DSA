@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/iamsachin-03/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/iamsachin-03/DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/iamsachin-03/DSA/tree/master/0127-word-ladder) |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/iamsachin-03/DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/iamsachin-03/DSA/tree/master/0127-word-ladder) |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0394-decode-string](https://github.com/iamsachin-03/DSA/tree/master/0394-decode-string) |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/iamsachin-03/DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/iamsachin-03/DSA/tree/master/0127-word-ladder) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 ## Union-Find
@@ -120,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/iamsachin-03/DSA/tree/master/0126-word-ladder-ii) |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 ## Trie
 |  |
@@ -162,5 +166,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/iamsachin-03/DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/iamsachin-03/DSA/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
