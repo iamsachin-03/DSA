@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0200-number-of-islands](https://github.com/iamsachin-03/DSA/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
+| [0542-01-matrix](https://github.com/iamsachin-03/DSA/tree/master/0542-01-matrix) |
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
 | [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
 | [0941-valid-mountain-array](https://github.com/iamsachin-03/DSA/tree/master/0941-valid-mountain-array) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/iamsachin-03/DSA/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/iamsachin-03/DSA/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
+| [0542-01-matrix](https://github.com/iamsachin-03/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/iamsachin-03/DSA/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/iamsachin-03/DSA/tree/master/1020-number-of-enclaves) |
 ## Union-Find
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/iamsachin-03/DSA/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/iamsachin-03/DSA/tree/master/0542-01-matrix) |
 ## Backtracking
 |  |
 | ------- |
@@ -184,5 +187,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/iamsachin-03/DSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/iamsachin-03/DSA/tree/master/0542-01-matrix) |
 | [1020-number-of-enclaves](https://github.com/iamsachin-03/DSA/tree/master/1020-number-of-enclaves) |
 <!---LeetCode Topics End-->
