@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/iamsachin-03/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0134-gas-station](https://github.com/iamsachin-03/DSA/tree/master/0134-gas-station) |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
+| [0200-number-of-islands](https://github.com/iamsachin-03/DSA/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
 | [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/iamsachin-03/DSA/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/iamsachin-03/DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Breadth-First Search
@@ -78,10 +80,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0126-word-ladder-ii](https://github.com/iamsachin-03/DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/iamsachin-03/DSA/tree/master/0127-word-ladder) |
+| [0200-number-of-islands](https://github.com/iamsachin-03/DSA/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/iamsachin-03/DSA/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 ## Graph Theory
 |  |
@@ -168,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0126-word-ladder-ii](https://github.com/iamsachin-03/DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/iamsachin-03/DSA/tree/master/0127-word-ladder) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/iamsachin-03/DSA/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
