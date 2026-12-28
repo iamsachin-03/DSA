@@ -72,11 +72,8 @@ class Solution:
         If total cables < n-1
             return -1
 
-        Otherwise,
-        If components = k
-
-        We need = k-1
-        cables to connect them.
+        Otherwise, If components = k
+        We need = k-1 cables to connect them.
 
         WHY?
         Connecting two components
