@@ -10,9 +10,7 @@ class Solution:
         🎯 FIRST THOUGHT
         ------------------------------------------------------------
         Every 0 is a possible candidate.
-        Question:
-            "If I convert THIS 0 into 1, what island size will I get?"
-
+        Question: "If I convert THIS 0 into 1, what island size will I get?"
         So we can try every zero.
         ============================================================
         ❌ BRUTE FORCE
@@ -24,11 +22,9 @@ class Solution:
             2. Run DFS/BFS to compute largest island.
             3. Restore it back to 0.
 
-        Finally return maximum island.
-        WHY IT WORKS?
+        Finally return maximum island. WHY IT WORKS?
         -------------
-        We literally try every possible flip.
-        WHY BAD?
+        We literally try every possible flip. WHY BAD?
         --------
         Suppose grid is N x N.
         Number of zeros ≈ N²
@@ -72,7 +68,6 @@ class Solution:
         # Uncomment to run brute
         # return ans
         '''
-
         """
         ============================================================
         🚀 OPTIMAL
@@ -80,22 +75,18 @@ class Solution:
         🧠 BIG OBSERVATION
         ============================================================
         In brute force, we recompute SAME islands again and again.
-
         Example:
             1 1 0
             1 1 0
 
         This island size = 4
 
-        If we flip ANY nearby zero,
-        we compute DFS of size 4 again.
-
+        If we flip ANY nearby zero, we compute DFS of size 4 again.
         Wasteful.
         ------------------------------------------------------------
         🎯 BETTER IDEA
         ------------------------------------------------------------
-        Compute EVERY island ONLY ONCE.
-        Give every island a unique ID.
+        Compute EVERY island ONLY ONCE. Give every island a unique ID.
 
         Example:
             2 2 0
@@ -104,23 +95,16 @@ class Solution:
 
         Store:
             island_id -> area
-
             2 -> 4
             3 -> 2
-
         ------------------------------------------------------------
         THEN...
-        For every zero:
-        Look at its 4 neighbours.
-        If neighbours belong to islands
+        For every zero: Look at its 4 neighbours. If neighbours belong to islands
             2
             3
             5
         New island size becomes
-            1
-            + area(2)
-            + area(3)
-            + area(5)
+            1 + area(2) + area(3) + area(5)
 
         IMPORTANT:
         Same island may touch from multiple directions.
@@ -161,7 +145,6 @@ class Solution:
         (needed when grid has no zero)
         """
         answer = max(island_area.values(), default=0)
-
         """
         ------------------------------------------------------------
         Step 2:
