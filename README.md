@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/iamsachin-03/DSA/tree/master/0542-01-matrix) |
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
 | [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
+| [0721-accounts-merge](https://github.com/iamsachin-03/DSA/tree/master/0721-accounts-merge) |
 | [0941-valid-mountain-array](https://github.com/iamsachin-03/DSA/tree/master/0941-valid-mountain-array) |
 | [1020-number-of-enclaves](https://github.com/iamsachin-03/DSA/tree/master/1020-number-of-enclaves) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/iamsachin-03/DSA/tree/master/2303-calculate-amount-paid-in-taxes) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/iamsachin-03/DSA/tree/master/0127-word-ladder) |
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
+| [0721-accounts-merge](https://github.com/iamsachin-03/DSA/tree/master/0721-accounts-merge) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/iamsachin-03/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1396-design-underground-system](https://github.com/iamsachin-03/DSA/tree/master/1396-design-underground-system) |
 | [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0611-valid-triangle-number](https://github.com/iamsachin-03/DSA/tree/master/0611-valid-triangle-number) |
 | [0645-set-mismatch](https://github.com/iamsachin-03/DSA/tree/master/0645-set-mismatch) |
+| [0721-accounts-merge](https://github.com/iamsachin-03/DSA/tree/master/0721-accounts-merge) |
 | [2402-meeting-rooms-iii](https://github.com/iamsachin-03/DSA/tree/master/2402-meeting-rooms-iii) |
 ## String
 |  |
@@ -71,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/iamsachin-03/DSA/tree/master/0140-word-break-ii) |
 | [0394-decode-string](https://github.com/iamsachin-03/DSA/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
+| [0721-accounts-merge](https://github.com/iamsachin-03/DSA/tree/master/0721-accounts-merge) |
 | [1396-design-underground-system](https://github.com/iamsachin-03/DSA/tree/master/1396-design-underground-system) |
 ## Depth-First Search
 |  |
@@ -80,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/iamsachin-03/DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0547-number-of-provinces](https://github.com/iamsachin-03/DSA/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/iamsachin-03/DSA/tree/master/0721-accounts-merge) |
 | [0802-find-eventual-safe-states](https://github.com/iamsachin-03/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/iamsachin-03/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/iamsachin-03/DSA/tree/master/1020-number-of-enclaves) |
@@ -94,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 | [0542-01-matrix](https://github.com/iamsachin-03/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/iamsachin-03/DSA/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/iamsachin-03/DSA/tree/master/0721-accounts-merge) |
 | [0802-find-eventual-safe-states](https://github.com/iamsachin-03/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/iamsachin-03/DSA/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/iamsachin-03/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -103,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/iamsachin-03/DSA/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/iamsachin-03/DSA/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/iamsachin-03/DSA/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/iamsachin-03/DSA/tree/master/0721-accounts-merge) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/iamsachin-03/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/iamsachin-03/DSA/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/iamsachin-03/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
